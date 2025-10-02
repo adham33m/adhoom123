@@ -1,0 +1,155 @@
+  header{
+    background-image: url(istockphoto-2151954310-612x612.webp);
+    background-size: cover;
+    background-position-x: center;
+    height: 700px;
+    padding-top: 100px;
+    p{
+        width: 100%;
+    }
+    h3{
+        padding-top:15px;
+        font-size: larger;
+         
+
+    }
+  }
+*{
+  font-family: sans-serif;
+}
+ .x{
+    text-align: center;
+    color:  white;
+ }
+ hr{
+    width: 300px;
+    color: blue;
+ }
+  .collision{
+    background-color: transparent;
+    color: white;
+    border: solid 1px rgb(3, 3, 251);
+    padding: 10px 20px;
+    text-align: center;
+     text-decoration: none;
+     margin: 0 10px;
+     border-radius: 10px;
+    
+
+  }
+  h1{
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 50px;
+  }
+  p{
+    width: 700px;
+  }
+  
+  .r{
+    padding-left: 250px;
+   
+}
+ 
+.d{
+   
+     padding-left: 1200px;
+}
+ footer{
+  width: 100%;
+  height: 550px;
+
+  background-image: linear-gradient(to right, rgba(0, 0, 255, 0.796),rgba(0, 128, 0, 0.023)),url("WhatsApp\ Image\ 2024-10-04\ at\ 3.07.42\ PM\ \(3\).jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  
+  
+ }
+ footer .hp{
+  padding-top: 50px;
+  color: white;
+  
+  }
+  input{
+    background-color: transparent;
+    width: 20%;
+    padding: 10px;
+    border: 2px solid #fff;
+    outline: none;
+    margin: 5px;
+  }
+  textarea{
+    background-color: transparent;
+    resize: none;
+    border: 2px solid #fff;
+    outline: none;
+  }
+span{
+  position: relative;
+  left:310px;
+}
+.ff input{
+   position: absolute;
+   left: 150px;
+}
+.yy{
+  position: relative;
+  left: 300px;
+  padding-left: 15px;
+  color: #fff;
+}
+.submit button{
+  position: relative;
+  left: 530px;
+  bottom: 10px;
+  cursor: pointer;
+  background-color: transparent;
+  border: 2px solid #fff;
+  padding: 8px 20px;
+  color: #fff;
+}
+.icons{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-left: 180px;
+
+
+
+}
+
+.gg{
+  width: 100%;
+  height: 400px;
+  background-color: #f0f8ff98;
+}
+
+.icons img{
+  margin-left: 120px;
+  border-radius: 20%;
+  margin-top: 105px;
+}
+.ee{
+  width: 10px;
+  font-size: 30px;
+  display: inline;
+  margin-left: 1000px;
+}
+.ee img{
+  position: relative;
+  left: 180px;
+  width: 60px;
+  margin-top: 40px;
+  border-radius: 50%;
+}
+section p{
+  position: relative;
+  top: -60px;
+  left: 80px;
+}
+html{
+  overflow-x: hidden;
+}
+section{
+  height: 100px;
+}
